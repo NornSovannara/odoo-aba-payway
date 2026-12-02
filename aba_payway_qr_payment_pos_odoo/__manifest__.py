@@ -1,7 +1,7 @@
 {
     'name': 'ABA PayWay for Odoo Point of Sale',
     'countries': ['KH'],
-    'version': '1.2',
+    'version': '1.3',
     'summary': 'Display dynamic payment QR codes on screen and printed bills.',
     'description': """
         Let customers pay using QR codes in Odoo POS.\n
